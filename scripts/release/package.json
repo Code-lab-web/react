@@ -17,7 +17,7 @@
     "log-update": "^2.1.0",
     "progress-estimator": "^0.2.1",
     "prompt-promise": "^1.0.3",
-    "puppeteer": "^24.15.0",
+    "puppeteer": "^25.0.2",
     "pushstate-server": "^3.1.0",
     "semver": "^5.7.3"
   }
